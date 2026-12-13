@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>한글 Studio – Learn Korean</title>
+<meta name="claude:search" content="A Korean learning app. Browse the Hangul alphabet with audio, build syllables from letters, review vocabulary with spaced-repetition flashcards, take quizzes and read a short guide to grammar. Styled like ink on hanji paper with an indigo and seal-red palette.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><h1><span class="kr">한</span>글 Studio</h1><div class="tools"><button class="ghost" id="theme" aria-label="Toggle theme">Theme</button><button class="ghost" id="reset">Reset progress</button></div></header>
+<nav role="tablist" id="tabs"></nav>
+<main id="view" aria-live="polite"></main>
+</div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
